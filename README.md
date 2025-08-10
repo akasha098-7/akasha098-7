@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Akasa 👋
 
-<!--
-**akasha098-7/akasha098-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year BTech IT Student** | 🚀 Aspiring Developer | ✍️ Content Creator
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Studying Information Technology at KTU
+- 💻 Familiar with Python, Java, SQL,Frontend
+- 🌟 Interested in AI, Web Development, and Hackathons
+- ✨ Love to write and explore new tech tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills & Tools
+ **Languages:** Python, Java, C
+ **Web:** HTML, CSS, JavaScript
+ **Tools:** VS Code, Git, GitHub
+
+## 📌 Featured Projects
+- **[aiResuMate]https://github.com/akasha098-7/AiResumeBuilder_MyResuMate** — AI-powered resume builder
+- **[Farmify]https://github.com/akasha098-7/FARMIFY-PROJECT** — Platform for farmers and pet caretakers
+
+## 📫 Connect with Me
+[![LinkedIn]https://www.linkedin.com/in/akasa-a-s-575977318 
+[![GitHub]https://github.com/akasha098-7/
+
+
+⭐️ From [akasha098-7](https://github.com/akasha098-7)
