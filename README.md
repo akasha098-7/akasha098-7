@@ -4,13 +4,13 @@ Third-year BTech IT Student** | 🚀 Aspiring Developer | ✍️ Content Creator
 
 ## 🚀 About Me
 - 🎓 Studying Information Technology at KTU
-- 💻 Familiar with Python, Java, SQL,Frontend
+- 💻 Familiar with Python, Java, SQL,Fullstack
 - 🌟 Interested in AI, Web Development, and Hackathons
 - ✨ Love to write and explore new tech tools
 
 ## 🛠 Skills & Tools
  **Languages:** Python, Java, C
- **Web:** HTML, CSS, JavaScript
+ **Web:** HTML, CSS, JavaScript,Node.js,Express,SQL
  **Tools:** VS Code, Git, GitHub
 
 ## 📌 Featured Projects
